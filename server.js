@@ -12,6 +12,7 @@ const PAYSTACK_SECRET = process.env.PAYSTACK_SECRET;
 const PAYPAL_CLIENT_ID = process.env.PAYPAL_CLIENT_ID;
 const PAYPAL_SECRET = process.env.PAYPAL_SECRET;
 const PAYPAL_API = process.env.PAYPAL_API || 'https://api-m.paypal.com';
+const FRONTEND_URL= process.env.FRONTEND_URL;
 
 function fieldFor(currency){
   if(currency==='USD') return 'balance_usd';
